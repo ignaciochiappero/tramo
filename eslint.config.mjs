@@ -18,6 +18,8 @@ const eslintConfig = defineConfig([
     "blob-report/**",
     // Generated Prisma client.
     "generated/**",
+    // The promo video: a Remotion project with its own packages and lint.
+    "video/**",
   ]),
 ]);
 
