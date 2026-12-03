@@ -4,6 +4,13 @@
 
 *Tu trabajo, tramo a tramo.* A web app to track how much time each person spends on each project: a timer that floats over your other apps, weekly views, and metrics. It's built for a small team running several projects in parallel. The type is brutalist, with poster-sized titles and numbers; the rest is soft, rounded and borderless.
 
+<picture>
+  <source srcset="docs/tour.avif" type="image/avif" />
+  <img src="docs/tour.webp" alt="The Tramo promo, watched on the Tramógrafo, a made-up retro device for watching time. First, where the day went and the spreadsheet nobody keeps. Then the app: the timer, pausing the same block, team tasks, the team's week, metrics for any range of days, marking what got paid, the filtered history, eight palettes and the floating clock. Last, the tests and database queries behind the figures shown." />
+</picture>
+
+▶ **[Watch it with sound](docs/promo.mp4)** (1:23) · [en español](docs/promo-es.mp4)
+
 Tramo is open source under the [Apache License 2.0](LICENSE). To run it, follow [docs/setup.md](docs/setup.md): it goes from a fresh clone to production, step by step, and people and AI agents can follow it as is.
 
 ## What it does
@@ -92,3 +99,5 @@ Contributions are welcome, from people and from AI agents. Start with [CONTRIBUT
 ## License
 
 Tramo is licensed under the [Apache License 2.0](LICENSE). See [NOTICE](NOTICE) for attributions.
+
+The promo video uses "Malt Shop Bop" by Kevin MacLeod ([incompetech.com](https://incompetech.com)), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), and sound effects from [freesound.org](https://freesound.org), credited in [video/public/sfx/CREDITS.md](video/public/sfx/CREDITS.md). Its source, and the measurements behind every figure it shows, are in [video/](video/).
