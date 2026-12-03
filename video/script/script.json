@@ -1,0 +1,171 @@
+{
+  "note": "Silent promo of Tramo, the open source time tracker. `vo` is the beat sheet: never spoken, it sets each line's length and where actions land. Captions carry the message on screen. Spanish is neutral (tú); the app itself shows its own Rioplatense UI, since every screen is a real capture.",
+  "claims": {
+    "tests": {
+      "new": "503 tests passing",
+      "method": "pnpm test (Vitest 5.0.5, Node 24.22.1) on the open source repository with feat/entry-history and fix/security-updates merged, 2026-12-03: 49 files, 503 passed in two runs in a row. A first run under heavy load had one timeout in features/guide/tour.test.ts that did not repeat."
+    },
+    "bulkPaid": {
+      "new": "300 blocks marked as paid in 1 statement",
+      "method": "features/time/paid.test.ts, \"sends one statement, however many blocks the range holds\": 300 blocks, statements counted with db.statementsOf on a real Postgres (PGlite)."
+    },
+    "historyQueries": {
+      "new": "4 statements per page of the filtered history, whatever the filters",
+      "method": "features/time/history.test.ts, \"the cost\": statements counted with db.statementsOf, with no filters and with every filter at once."
+    },
+    "palettes": {
+      "new": "8 palettes, light or dark",
+      "method": "PALETTES in lib/theme.ts (lima, salvia, cielo, indigo, orquidea, coral, ambar, grafito), each with a dark and a light mode."
+    },
+    "license": {
+      "new": "Apache-2.0",
+      "method": "LICENSE in the repository."
+    },
+    "footnotes": {
+      "en": [
+        "Query counts come from the project's own test suite, run against a real Postgres (PGlite).",
+        "The floating clock works in desktop Chrome and Edge.",
+        "Demo data: a made-up studio. The app's own screens, in Spanish."
+      ],
+      "es": [
+        "Las consultas salen de los tests del propio proyecto, contra un Postgres real (PGlite).",
+        "El reloj flotante funciona en Chrome y Edge de escritorio.",
+        "Datos de ejemplo: un estudio inventado. Las pantallas son las de la app."
+      ]
+    }
+  },
+  "lines": [
+    {
+      "id": "A0",
+      "scene": "S0",
+      "vo": {
+        "en": "Please stand by... We interrupt this program. Where did your day go?",
+        "es": "Espere un momento... Interrumpimos este programa. ¿En qué se te fue el día?"
+      },
+      "captions": {
+        "en": ["PLEASE STAND BY", "WE INTERRUPT THIS PROGRAM", "WHERE DID YOUR DAY GO?"],
+        "es": ["ESPERE UN MOMENTO", "INTERRUMPIMOS ESTE PROGRAMA", "¿EN QUÉ SE TE FUE EL DÍA?"]
+      }
+    },
+    {
+      "id": "A1",
+      "scene": "S1",
+      "vo": {
+        "en": "Meet Tramo! Pick a project, press play... and pause whenever you need. It is still the same block.",
+        "es": "¡Les presentamos Tramo! Elige un proyecto, presiona play... y pausa cuando lo necesites. Sigue siendo el mismo tramo."
+      },
+      "captions": {
+        "en": ["TRAMO", "YOUR WORK, BLOCK BY BLOCK", "PICK A PROJECT. PRESS PLAY.", "PAUSE. SAME BLOCK."],
+        "es": ["TRAMO", "TU TRABAJO, TRAMO A TRAMO", "ELIGE UN PROYECTO. PRESIONA PLAY.", "PAUSA. EL MISMO TRAMO."]
+      }
+    },
+    {
+      "id": "A2",
+      "scene": "S2",
+      "vo": {
+        "en": "The old way? A spreadsheet nobody updates... and nobody knows what got paid.",
+        "es": "¿La forma de antes? Una hoja de cálculo que nadie actualiza... y nadie sabe qué se pagó."
+      },
+      "captions": {
+        "en": ["EXHIBIT A: THE SPREADSHEET", "WHAT GOT PAID? NOBODY KNOWS."],
+        "es": ["PRUEBA A: LA HOJA DE CÁLCULO", "¿QUÉ SE PAGÓ? NADIE SABE."]
+      }
+    },
+    {
+      "id": "A3a",
+      "scene": "S5",
+      "vo": {
+        "en": "Work as a team: shared tasks for everyone... and the whole team's week at a glance.",
+        "es": "Trabaja en equipo: tareas compartidas para todos... y la semana de todo el equipo de un vistazo."
+      },
+      "captions": {
+        "en": ["TEAM TASKS", "THE WHOLE TEAM'S WEEK"],
+        "es": ["TAREAS DEL EQUIPO", "LA SEMANA DE TODO EL EQUIPO"]
+      }
+    },
+    {
+      "id": "A3b",
+      "scene": "S6",
+      "vo": {
+        "en": "Pick any range on the calendar... and see where every hour went, by project and by person.",
+        "es": "Elige cualquier rango en el calendario... y mira adónde fue cada hora, por proyecto y por persona."
+      },
+      "captions": {
+        "en": ["ANY RANGE OF DAYS", "BY PROJECT. BY PERSON."],
+        "es": ["CUALQUIER RANGO DE DÍAS", "POR PROYECTO Y POR PERSONA"]
+      }
+    },
+    {
+      "id": "A3c",
+      "scene": "S7",
+      "vo": {
+        "en": "Got paid? Choose the project, the person and the dates... and mark the whole month in one go.",
+        "es": "¿Te pagaron? Elige el proyecto, la persona y las fechas... y marca el mes entero de una vez."
+      },
+      "captions": {
+        "en": ["MARK WHAT GOT PAID", "A WHOLE MONTH IN ONE GO"],
+        "es": ["MARCA LO QUE SE PAGÓ", "UN MES ENTERO, DE UNA VEZ"]
+      }
+    },
+    {
+      "id": "A3d",
+      "scene": "S8",
+      "vo": {
+        "en": "Looking back? Filter the history by person, dates or task... and it all adds up.",
+        "es": "¿Quieres mirar atrás? Filtra el historial por persona, fechas o tarea... y todo se combina."
+      },
+      "captions": {
+        "en": ["THE WHOLE HISTORY", "FILTERS THAT ADD UP"],
+        "es": ["TODO EL HISTORIAL", "FILTROS QUE SE COMBINAN"]
+      }
+    },
+    {
+      "id": "A3e",
+      "scene": "S9",
+      "vo": {
+        "en": "Eight palettes, light or dark. And a floating clock that stays in sight.",
+        "es": "Ocho paletas, en claro u oscuro. Y un reloj flotante que queda siempre a la vista."
+      },
+      "captions": {
+        "en": ["8 PALETTES · LIGHT OR DARK", "A FLOATING CLOCK"],
+        "es": ["8 PALETAS · CLARO U OSCURO", "UN RELOJ FLOTANTE"]
+      }
+    },
+    {
+      "id": "A4a",
+      "scene": "S4",
+      "vo": {
+        "en": "Under the hood, every feature has its tests.",
+        "es": "Por dentro, cada función tiene sus tests."
+      },
+      "captions": {
+        "en": ["UNDER THE HOOD", "TESTS PASSING"],
+        "es": ["POR DENTRO", "TESTS EN VERDE"]
+      }
+    },
+    {
+      "id": "A4b",
+      "scene": "S4",
+      "vo": {
+        "en": "Three hundred blocks marked as paid in one single query. The filtered history in four, whatever the filters.",
+        "es": "Trescientos tramos marcados como pagados en una sola consulta. El historial filtrado en cuatro, con cualquier filtro."
+      },
+      "captions": {
+        "en": ["300 BLOCKS PAID: 1 QUERY", "FILTERED HISTORY: 4 QUERIES"],
+        "es": ["300 TRAMOS PAGADOS: 1 CONSULTA", "HISTORIAL FILTRADO: 4 CONSULTAS"]
+      }
+    },
+    {
+      "id": "A5",
+      "scene": "S10",
+      "vo": {
+        "en": "Tramo is free and open source. Run it on your own server. Get it on GitHub... today!",
+        "es": "Tramo es gratis y de código abierto. Instálalo en tu propio servidor. Encuéntralo en GitHub... ¡hoy mismo!"
+      },
+      "captions": {
+        "en": ["FREE", "OPEN SOURCE", "ON YOUR OWN SERVER", "github.com/ignaciochiappero/tramo"],
+        "es": ["GRATIS", "CÓDIGO ABIERTO", "EN TU PROPIO SERVIDOR", "github.com/ignaciochiappero/tramo"]
+      }
+    }
+  ]
+}

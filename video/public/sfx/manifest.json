@@ -1,0 +1,1136 @@
+{
+ "note": "One-shots peak-normalised to -3 dBFS; loops peak-normalised to the level stated by their peak_dbfs. integrated_lufs is null for clips shorter than 0.4 s (BS.1770 gate).",
+ "count": 51,
+ "files": [
+  {
+   "file": "bell_ding.wav",
+   "kind": "oneshot",
+   "description": "desk service bell ding",
+   "duration_s": 2.005,
+   "channels": 1,
+   "sample_rate": 48000,
+   "bit_depth": 24,
+   "peak_dbfs": -3.0,
+   "rms_dbfs": -21.1,
+   "integrated_lufs": -17.9,
+   "sources": [
+    {
+     "source_file": "sfx/analog/service_bell_alaskarobotics.wav",
+     "source_page": "https://freesound.org/s/221515/",
+     "author": "AlaskaRobotics",
+     "license": "CC0-1.0",
+     "attribution": null,
+     "cut_start_s": 0.265
+    }
+   ]
+  },
+  {
+   "file": "cha_ching.wav",
+   "kind": "oneshot",
+   "description": "antique cash register cha-ching",
+   "duration_s": 1.605,
+   "channels": 1,
+   "sample_rate": 48000,
+   "bit_depth": 24,
+   "peak_dbfs": -3.0,
+   "rms_dbfs": -25.1,
+   "integrated_lufs": -20.6,
+   "sources": [
+    {
+     "source_file": "sfx/analog/cash_register_purchase_zott.wav",
+     "source_page": "https://freesound.org/s/209578/",
+     "author": "Zott820",
+     "license": "CC0-1.0",
+     "attribution": null,
+     "cut_start_s": 0.092
+    }
+   ]
+  },
+  {
+   "file": "clunk_1.wav",
+   "kind": "oneshot",
+   "description": "rotary switch detent clunk",
+   "duration_s": 0.225,
+   "channels": 1,
+   "sample_rate": 48000,
+   "bit_depth": 24,
+   "peak_dbfs": -3.0,
+   "rms_dbfs": -30.8,
+   "integrated_lufs": null,
+   "sources": [
+    {
+     "source_file": "sfx/tv/old_radio_rotary_switch_eneibol.wav",
+     "source_page": "https://freesound.org/s/369964/",
+     "author": "eneibol",
+     "license": "CC0-1.0",
+     "attribution": null,
+     "cut_start_s": 0.878
+    }
+   ]
+  },
+  {
+   "file": "clunk_2.wav",
+   "kind": "oneshot",
+   "description": "rotary switch detent clunk",
+   "duration_s": 0.225,
+   "channels": 1,
+   "sample_rate": 48000,
+   "bit_depth": 24,
+   "peak_dbfs": -3.0,
+   "rms_dbfs": -30.5,
+   "integrated_lufs": null,
+   "sources": [
+    {
+     "source_file": "sfx/tv/old_radio_rotary_switch_eneibol.wav",
+     "source_page": "https://freesound.org/s/369964/",
+     "author": "eneibol",
+     "license": "CC0-1.0",
+     "attribution": null,
+     "cut_start_s": 1.978
+    }
+   ]
+  },
+  {
+   "file": "clunk_3.wav",
+   "kind": "oneshot",
+   "description": "rotary switch detent clunk",
+   "duration_s": 0.225,
+   "channels": 1,
+   "sample_rate": 48000,
+   "bit_depth": 24,
+   "peak_dbfs": -3.0,
+   "rms_dbfs": -30.1,
+   "integrated_lufs": null,
+   "sources": [
+    {
+     "source_file": "sfx/tv/old_radio_rotary_switch_eneibol.wav",
+     "source_page": "https://freesound.org/s/369964/",
+     "author": "eneibol",
+     "license": "CC0-1.0",
+     "attribution": null,
+     "cut_start_s": 2.96
+    }
+   ]
+  },
+  {
+   "file": "counter_roll.wav",
+   "kind": "oneshot",
+   "description": "many split-flap flaps fluttering",
+   "duration_s": 1.105,
+   "channels": 1,
+   "sample_rate": 48000,
+   "bit_depth": 24,
+   "peak_dbfs": -3.0,
+   "rms_dbfs": -18.4,
+   "integrated_lufs": -15.2,
+   "sources": [
+    {
+     "source_file": "sfx/analog/split_flap_ngruber.wav",
+     "source_page": "https://freesound.org/s/261244/",
+     "author": "ngruber",
+     "license": "CC0-1.0",
+     "attribution": null,
+     "cut_start_s": 57.226
+    }
+   ]
+  },
+  {
+   "file": "counter_tick_1.wav",
+   "kind": "oneshot",
+   "description": "single split-flap flap",
+   "duration_s": 0.145,
+   "channels": 1,
+   "sample_rate": 48000,
+   "bit_depth": 24,
+   "peak_dbfs": -3.0,
+   "rms_dbfs": -19.9,
+   "integrated_lufs": null,
+   "sources": [
+    {
+     "source_file": "sfx/analog/split_flap_ngruber.wav",
+     "source_page": "https://freesound.org/s/261244/",
+     "author": "ngruber",
+     "license": "CC0-1.0",
+     "attribution": null,
+     "cut_start_s": 32.441
+    }
+   ]
+  },
+  {
+   "file": "counter_tick_2.wav",
+   "kind": "oneshot",
+   "description": "single split-flap flap",
+   "duration_s": 0.145,
+   "channels": 1,
+   "sample_rate": 48000,
+   "bit_depth": 24,
+   "peak_dbfs": -3.0,
+   "rms_dbfs": -21.3,
+   "integrated_lufs": null,
+   "sources": [
+    {
+     "source_file": "sfx/analog/split_flap_ngruber.wav",
+     "source_page": "https://freesound.org/s/261244/",
+     "author": "ngruber",
+     "license": "CC0-1.0",
+     "attribution": null,
+     "cut_start_s": 16.649
+    }
+   ]
+  },
+  {
+   "file": "counter_tick_3.wav",
+   "kind": "oneshot",
+   "description": "single split-flap flap",
+   "duration_s": 0.145,
+   "channels": 1,
+   "sample_rate": 48000,
+   "bit_depth": 24,
+   "peak_dbfs": -3.0,
+   "rms_dbfs": -19.6,
+   "integrated_lufs": null,
+   "sources": [
+    {
+     "source_file": "sfx/analog/split_flap_ngruber.wav",
+     "source_page": "https://freesound.org/s/261244/",
+     "author": "ngruber",
+     "license": "CC0-1.0",
+     "attribution": null,
+     "cut_start_s": 35.181
+    }
+   ]
+  },
+  {
+   "file": "counter_tick_4.wav",
+   "kind": "oneshot",
+   "description": "single split-flap flap",
+   "duration_s": 0.145,
+   "channels": 1,
+   "sample_rate": 48000,
+   "bit_depth": 24,
+   "peak_dbfs": -3.0,
+   "rms_dbfs": -19.3,
+   "integrated_lufs": null,
+   "sources": [
+    {
+     "source_file": "sfx/analog/split_flap_ngruber.wav",
+     "source_page": "https://freesound.org/s/261244/",
+     "author": "ngruber",
+     "license": "CC0-1.0",
+     "attribution": null,
+     "cut_start_s": 34.181
+    }
+   ]
+  },
+  {
+   "file": "counter_tick_5.wav",
+   "kind": "oneshot",
+   "description": "single split-flap flap",
+   "duration_s": 0.145,
+   "channels": 1,
+   "sample_rate": 48000,
+   "bit_depth": 24,
+   "peak_dbfs": -3.0,
+   "rms_dbfs": -17.6,
+   "integrated_lufs": null,
+   "sources": [
+    {
+     "source_file": "sfx/analog/split_flap_ngruber.wav",
+     "source_page": "https://freesound.org/s/261244/",
+     "author": "ngruber",
+     "license": "CC0-1.0",
+     "attribution": null,
+     "cut_start_s": 19.827
+    }
+   ]
+  },
+  {
+   "file": "counter_tick_6.wav",
+   "kind": "oneshot",
+   "description": "single split-flap flap",
+   "duration_s": 0.145,
+   "channels": 1,
+   "sample_rate": 48000,
+   "bit_depth": 24,
+   "peak_dbfs": -3.0,
+   "rms_dbfs": -17.2,
+   "integrated_lufs": null,
+   "sources": [
+    {
+     "source_file": "sfx/analog/split_flap_ngruber.wav",
+     "source_page": "https://freesound.org/s/261244/",
+     "author": "ngruber",
+     "license": "CC0-1.0",
+     "attribution": null,
+     "cut_start_s": 39.037
+    }
+   ]
+  },
+  {
+   "file": "geiger_ticks.wav",
+   "kind": "oneshot",
+   "description": "sparse Geiger counter clicks",
+   "duration_s": 2.505,
+   "channels": 1,
+   "sample_rate": 48000,
+   "bit_depth": 24,
+   "peak_dbfs": -3.0,
+   "rms_dbfs": -33.9,
+   "integrated_lufs": -31.7,
+   "sources": [
+    {
+     "source_file": "sfx/analog/geiger_med_cookies.wav",
+     "source_page": "https://freesound.org/s/555923/",
+     "author": "cookies+policy",
+     "license": "CC0-1.0",
+     "attribution": null,
+     "cut_start_s": 0.174
+    }
+   ]
+  },
+  {
+   "file": "impact_low_1.wav",
+   "kind": "oneshot",
+   "description": "steel bridge contact-mic boom",
+   "duration_s": 2.205,
+   "channels": 1,
+   "sample_rate": 48000,
+   "bit_depth": 24,
+   "peak_dbfs": -3.0,
+   "rms_dbfs": -19.1,
+   "integrated_lufs": -22.3,
+   "sources": [
+    {
+     "source_file": "sfx/motion/bridge_boom_klankbeeld.wav",
+     "source_page": "https://freesound.org/s/195790/",
+     "author": "klankbeeld",
+     "license": "CC-BY-4.0",
+     "attribution": "\"cinematic boom 130730_06.wav\" by klankbeeld (https://freesound.org/s/195790/) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+     "cut_start_s": 0.004
+    }
+   ]
+  },
+  {
+   "file": "impact_low_2.wav",
+   "kind": "oneshot",
+   "description": "low cinematic boom",
+   "duration_s": 2.405,
+   "channels": 2,
+   "sample_rate": 48000,
+   "bit_depth": 24,
+   "peak_dbfs": -3.0,
+   "rms_dbfs": -18.5,
+   "integrated_lufs": -19.7,
+   "sources": [
+    {
+     "source_file": "sfx/motion/low_movie_boom_rickeyc.wav",
+     "source_page": "https://freesound.org/s/165109/",
+     "author": "rickeyc",
+     "license": "CC0-1.0",
+     "attribution": null,
+     "cut_start_s": 6.154
+    }
+   ]
+  },
+  {
+   "file": "mouse_click_1.wav",
+   "kind": "oneshot",
+   "description": "mouse button click",
+   "duration_s": 0.125,
+   "channels": 1,
+   "sample_rate": 48000,
+   "bit_depth": 24,
+   "peak_dbfs": -3.0,
+   "rms_dbfs": -24.9,
+   "integrated_lufs": null,
+   "sources": [
+    {
+     "source_file": "sfx/motion/mouse_click_hunter.wav",
+     "source_page": "https://freesound.org/s/256455/",
+     "author": "HunteR4708",
+     "license": "CC0-1.0",
+     "attribution": null,
+     "cut_start_s": 0.108
+    }
+   ]
+  },
+  {
+   "file": "mouse_click_2.wav",
+   "kind": "oneshot",
+   "description": "mouse button click",
+   "duration_s": 0.125,
+   "channels": 1,
+   "sample_rate": 48000,
+   "bit_depth": 24,
+   "peak_dbfs": -3.0,
+   "rms_dbfs": -26.4,
+   "integrated_lufs": null,
+   "sources": [
+    {
+     "source_file": "sfx/motion/mouse_click_pixeliota.wav",
+     "source_page": "https://freesound.org/s/678248/",
+     "author": "Pixeliota",
+     "license": "CC0-1.0",
+     "attribution": null,
+     "cut_start_s": 0.386
+    }
+   ]
+  },
+  {
+   "file": "page_flip_1.wav",
+   "kind": "oneshot",
+   "description": "paper page turn",
+   "duration_s": 0.905,
+   "channels": 1,
+   "sample_rate": 48000,
+   "bit_depth": 24,
+   "peak_dbfs": -3.0,
+   "rms_dbfs": -27.1,
+   "integrated_lufs": -23.9,
+   "sources": [
+    {
+     "source_file": "sfx/motion/page_turn_davidbain.wav",
+     "source_page": "https://freesound.org/s/136778/",
+     "author": "davidbain",
+     "license": "CC0-1.0",
+     "attribution": null,
+     "cut_start_s": 0.95
+    }
+   ]
+  },
+  {
+   "file": "page_flip_2.wav",
+   "kind": "oneshot",
+   "description": "book page flip",
+   "duration_s": 0.905,
+   "channels": 1,
+   "sample_rate": 48000,
+   "bit_depth": 24,
+   "peak_dbfs": -3.0,
+   "rms_dbfs": -29.9,
+   "integrated_lufs": -29.3,
+   "sources": [
+    {
+     "source_file": "sfx/motion/page_flip_kevinpro.wav",
+     "source_page": "https://freesound.org/s/382230/",
+     "author": "kevinpro",
+     "license": "CC0-1.0",
+     "attribution": null,
+     "cut_start_s": 0.29
+    }
+   ]
+  },
+  {
+   "file": "paper_slide.wav",
+   "kind": "oneshot",
+   "description": "paper sliding rustle",
+   "duration_s": 0.905,
+   "channels": 1,
+   "sample_rate": 48000,
+   "bit_depth": 24,
+   "peak_dbfs": -3.0,
+   "rms_dbfs": -24.2,
+   "integrated_lufs": -19.9,
+   "sources": [
+    {
+     "source_file": "sfx/motion/book_page_turn_kodack.wav",
+     "source_page": "https://freesound.org/s/256475/",
+     "author": "Kodack",
+     "license": "CC0-1.0",
+     "attribution": null,
+     "cut_start_s": 8.0
+    }
+   ]
+  },
+  {
+   "file": "projector_loop.wav",
+   "kind": "loop",
+   "description": "16 mm film projector running loop",
+   "duration_s": 10.0,
+   "channels": 2,
+   "sample_rate": 48000,
+   "bit_depth": 24,
+   "peak_dbfs": -12.0,
+   "rms_dbfs": -27.9,
+   "integrated_lufs": -24.1,
+   "sources": [
+    {
+     "source_file": "sfx/analog/projector_16mm_eiki_alsub.wav",
+     "source_page": "https://freesound.org/s/124926/",
+     "author": "al_sub",
+     "license": "CC-BY-4.0",
+     "attribution": "\"16mm_projector.wav\" by al_sub (https://freesound.org/s/124926/) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+     "cut_start_s": null
+    }
+   ]
+  },
+  {
+   "file": "radio_tune.wav",
+   "kind": "oneshot",
+   "description": "shortwave radio tuning sweep",
+   "duration_s": 1.505,
+   "channels": 2,
+   "sample_rate": 48000,
+   "bit_depth": 24,
+   "peak_dbfs": -3.0,
+   "rms_dbfs": -17.6,
+   "integrated_lufs": -13.0,
+   "sources": [
+    {
+     "source_file": "sfx/analog/radio_tuning_quantumriver.wav",
+     "source_page": "https://freesound.org/s/552160/",
+     "author": "quantumriver",
+     "license": "CC0-1.0",
+     "attribution": null,
+     "cut_start_s": 14.67
+    }
+   ]
+  },
+  {
+   "file": "room_tone_loop.wav",
+   "kind": "loop",
+   "description": "CRT mains hum plus 15.5 kHz whine, very quiet loop",
+   "duration_s": 10.0,
+   "channels": 2,
+   "sample_rate": 48000,
+   "bit_depth": 24,
+   "peak_dbfs": -24.0,
+   "rms_dbfs": -36.2,
+   "integrated_lufs": -32.4,
+   "sources": [
+    {
+     "source_file": "sfx/tv/bw_tv_on_hum_off_erh.wav",
+     "source_page": "https://freesound.org/people/ERH/sounds/30950/",
+     "author": "ERH",
+     "license": "CC-BY-4.0",
+     "attribution": "\"tv on hum off.wav\" by ERH (https://freesound.org/people/ERH/sounds/30950/) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+     "cut_start_s": null
+    },
+    {
+     "source_file": "sfx/tv/crt_whine_fission9.wav",
+     "source_page": "https://freesound.org/people/Fission9/sounds/693863/",
+     "author": "Fission9",
+     "license": "CC0-1.0",
+     "attribution": null,
+     "cut_start_s": null
+    }
+   ]
+  },
+  {
+   "file": "stamp.wav",
+   "kind": "oneshot",
+   "description": "rubber stamp thud on desk",
+   "duration_s": 0.755,
+   "channels": 1,
+   "sample_rate": 48000,
+   "bit_depth": 24,
+   "peak_dbfs": -3.0,
+   "rms_dbfs": -21.8,
+   "integrated_lufs": -22.8,
+   "sources": [
+    {
+     "source_file": "sfx/analog/stamp_traditional_ifekry.wav",
+     "source_page": "https://freesound.org/s/470710/",
+     "author": "I.fekry",
+     "license": "CC0-1.0",
+     "attribution": null,
+     "cut_start_s": 0.501
+    }
+   ]
+  },
+  {
+   "file": "static_burst_1.wav",
+   "kind": "oneshot",
+   "description": "bright TV static burst",
+   "duration_s": 0.405,
+   "channels": 1,
+   "sample_rate": 48000,
+   "bit_depth": 24,
+   "peak_dbfs": -3.0,
+   "rms_dbfs": -13.3,
+   "integrated_lufs": -10.1,
+   "sources": [
+    {
+     "source_file": "sfx/tv/tv_static_kleber.wav",
+     "source_page": "https://freesound.org/people/Kleber_KGF/sounds/354019/",
+     "author": "Kleber_KGF",
+     "license": "CC0-1.0",
+     "attribution": null,
+     "cut_start_s": 0.5
+    }
+   ]
+  },
+  {
+   "file": "static_burst_2.wav",
+   "kind": "oneshot",
+   "description": "mid band vintage TV static burst",
+   "duration_s": 0.355,
+   "channels": 1,
+   "sample_rate": 48000,
+   "bit_depth": 24,
+   "peak_dbfs": -3.0,
+   "rms_dbfs": -18.3,
+   "integrated_lufs": null,
+   "sources": [
+    {
+     "source_file": "sfx/tv/sixties_tv_static_fragile.wav",
+     "source_page": "https://freesound.org/people/f-r-a-g-i-l-e/sounds/478760/",
+     "author": "f-r-a-g-i-l-e",
+     "license": "CC0-1.0",
+     "attribution": null,
+     "cut_start_s": 2.0
+    }
+   ]
+  },
+  {
+   "file": "static_burst_3.wav",
+   "kind": "oneshot",
+   "description": "dense low-mid tuned-off TV static burst",
+   "duration_s": 0.305,
+   "channels": 1,
+   "sample_rate": 48000,
+   "bit_depth": 24,
+   "peak_dbfs": -3.0,
+   "rms_dbfs": -14.7,
+   "integrated_lufs": null,
+   "sources": [
+    {
+     "source_file": "sfx/tv/tv_static_gaiamuse.wav",
+     "source_page": "https://freesound.org/people/Gaiamuse/sounds/50500/",
+     "author": "Gaiamuse",
+     "license": "CC0-1.0",
+     "attribution": null,
+     "cut_start_s": 3.0
+    }
+   ]
+  },
+  {
+   "file": "static_burst_4.wav",
+   "kind": "oneshot",
+   "description": "loud low-band TV static burst",
+   "duration_s": 0.255,
+   "channels": 1,
+   "sample_rate": 48000,
+   "bit_depth": 24,
+   "peak_dbfs": -3.0,
+   "rms_dbfs": -16.1,
+   "integrated_lufs": null,
+   "sources": [
+    {
+     "source_file": "sfx/tv/vintage_static_oliwoli.wav",
+     "source_page": "https://freesound.org/s/633174/",
+     "author": "oliwoli",
+     "license": "CC0-1.0",
+     "attribution": null,
+     "cut_start_s": 9.0
+    }
+   ]
+  },
+  {
+   "file": "static_long.wav",
+   "kind": "oneshot",
+   "description": "TV static, steady 1.8 s",
+   "duration_s": 1.805,
+   "channels": 2,
+   "sample_rate": 48000,
+   "bit_depth": 24,
+   "peak_dbfs": -3.0,
+   "rms_dbfs": -22.9,
+   "integrated_lufs": -21.2,
+   "sources": [
+    {
+     "source_file": "sfx/tv/tv_static_kleber.wav",
+     "source_page": "https://freesound.org/people/Kleber_KGF/sounds/354019/",
+     "author": "Kleber_KGF",
+     "license": "CC0-1.0",
+     "attribution": null,
+     "cut_start_s": 1.2
+    }
+   ]
+  },
+  {
+   "file": "switch_heavy.wav",
+   "kind": "oneshot",
+   "description": "heavy metal toggle switch clack",
+   "duration_s": 0.405,
+   "channels": 1,
+   "sample_rate": 48000,
+   "bit_depth": 24,
+   "peak_dbfs": -3.0,
+   "rms_dbfs": -31.1,
+   "integrated_lufs": -29.0,
+   "sources": [
+    {
+     "source_file": "sfx/analog/heavy_switch_splicesound.wav",
+     "source_page": "https://freesound.org/s/188194/",
+     "author": "SpliceSound",
+     "license": "CC0-1.0",
+     "attribution": null,
+     "cut_start_s": 2.986
+    }
+   ]
+  },
+  {
+   "file": "tape_rewind.wav",
+   "kind": "oneshot",
+   "description": "cassette tape fast wind whirr",
+   "duration_s": 1.35,
+   "channels": 1,
+   "sample_rate": 48000,
+   "bit_depth": 24,
+   "peak_dbfs": -3.0,
+   "rms_dbfs": -20.0,
+   "integrated_lufs": -17.2,
+   "sources": [
+    {
+     "source_file": "sfx/analog/tape_fwd_rev_synth2.wav",
+     "source_page": "https://freesound.org/s/786141/",
+     "author": "synth2",
+     "license": "CC0-1.0",
+     "attribution": null,
+     "cut_start_s": 0.0
+    }
+   ]
+  },
+  {
+   "file": "tv_off.wav",
+   "kind": "oneshot",
+   "description": "CRT TV switch-off: thump and decay",
+   "duration_s": 1.255,
+   "channels": 1,
+   "sample_rate": 48000,
+   "bit_depth": 24,
+   "peak_dbfs": -3.0,
+   "rms_dbfs": -24.5,
+   "integrated_lufs": -31.3,
+   "sources": [
+    {
+     "source_file": "sfx/tv/tv_click_on_off_trp.wav",
+     "source_page": "https://freesound.org/s/576959/",
+     "author": "TRP",
+     "license": "CC0-1.0",
+     "attribution": null,
+     "cut_start_s": 0.897
+    }
+   ]
+  },
+  {
+   "file": "tv_on.wav",
+   "kind": "oneshot",
+   "description": "CRT TV switch-on: click, whine, thump, hum",
+   "duration_s": 2.005,
+   "channels": 1,
+   "sample_rate": 48000,
+   "bit_depth": 24,
+   "peak_dbfs": -3.0,
+   "rms_dbfs": -25.6,
+   "integrated_lufs": -26.4,
+   "sources": [
+    {
+     "source_file": "sfx/tv/bw_tv_on_hum_off_erh.wav",
+     "source_page": "https://freesound.org/people/ERH/sounds/30950/",
+     "author": "ERH",
+     "license": "CC-BY-4.0",
+     "attribution": "\"tv on hum off.wav\" by ERH (https://freesound.org/people/ERH/sounds/30950/) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+     "cut_start_s": 2.548
+    }
+   ]
+  },
+  {
+   "file": "type_bell.wav",
+   "kind": "oneshot",
+   "description": "typewriter bell ding",
+   "duration_s": 0.855,
+   "channels": 1,
+   "sample_rate": 48000,
+   "bit_depth": 24,
+   "peak_dbfs": -3.0,
+   "rms_dbfs": -25.4,
+   "integrated_lufs": -25.2,
+   "sources": [
+    {
+     "source_file": "sfx/analog/typewriter_bell_ramsamba.wav",
+     "source_page": "https://freesound.org/s/318687/",
+     "author": "ramsamba",
+     "license": "CC0-1.0",
+     "attribution": null,
+     "cut_start_s": 0.0
+    }
+   ]
+  },
+  {
+   "file": "type_key_1.wav",
+   "kind": "oneshot",
+   "description": "single typewriter key strike",
+   "duration_s": 0.205,
+   "channels": 1,
+   "sample_rate": 48000,
+   "bit_depth": 24,
+   "peak_dbfs": -3.0,
+   "rms_dbfs": -20.3,
+   "integrated_lufs": null,
+   "sources": [
+    {
+     "source_file": "sfx/analog/typewriter_single_key_yottasounds.wav",
+     "source_page": "https://freesound.org/s/380138/",
+     "author": "yottasounds",
+     "license": "CC0-1.0",
+     "attribution": null,
+     "cut_start_s": 0.009
+    }
+   ]
+  },
+  {
+   "file": "type_key_2.wav",
+   "kind": "oneshot",
+   "description": "single typewriter key strike",
+   "duration_s": 0.205,
+   "channels": 1,
+   "sample_rate": 48000,
+   "bit_depth": 24,
+   "peak_dbfs": -3.0,
+   "rms_dbfs": -27.6,
+   "integrated_lufs": null,
+   "sources": [
+    {
+     "source_file": "sfx/analog/typewriter_key_03_bryansaraiva.wav",
+     "source_page": "https://freesound.org/s/820350/",
+     "author": "BryanSaraiva",
+     "license": "CC-BY-4.0",
+     "attribution": "\"Typewriter Key Press 03\" by BryanSaraiva (https://freesound.org/s/820350/) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+     "cut_start_s": 0.048
+    }
+   ]
+  },
+  {
+   "file": "type_key_3.wav",
+   "kind": "oneshot",
+   "description": "single typewriter key strike",
+   "duration_s": 0.155,
+   "channels": 1,
+   "sample_rate": 48000,
+   "bit_depth": 24,
+   "peak_dbfs": -3.0,
+   "rms_dbfs": -25.7,
+   "integrated_lufs": null,
+   "sources": [
+    {
+     "source_file": "sfx/analog/typewriter_key_06_bryansaraiva.wav",
+     "source_page": "https://freesound.org/s/820353/",
+     "author": "BryanSaraiva",
+     "license": "CC-BY-4.0",
+     "attribution": "\"Typewriter Key Press 06\" by BryanSaraiva (https://freesound.org/s/820353/) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+     "cut_start_s": 0.032
+    }
+   ]
+  },
+  {
+   "file": "type_key_4.wav",
+   "kind": "oneshot",
+   "description": "single typewriter key strike",
+   "duration_s": 0.205,
+   "channels": 1,
+   "sample_rate": 48000,
+   "bit_depth": 24,
+   "peak_dbfs": -3.0,
+   "rms_dbfs": -26.6,
+   "integrated_lufs": null,
+   "sources": [
+    {
+     "source_file": "sfx/analog/typewriter_sounds_gate13.wav",
+     "source_page": "https://freesound.org/s/697389/",
+     "author": "Gate13",
+     "license": "CC0-1.0",
+     "attribution": null,
+     "cut_start_s": 94.178
+    }
+   ]
+  },
+  {
+   "file": "type_key_5.wav",
+   "kind": "oneshot",
+   "description": "single typewriter key strike",
+   "duration_s": 0.205,
+   "channels": 1,
+   "sample_rate": 48000,
+   "bit_depth": 24,
+   "peak_dbfs": -3.0,
+   "rms_dbfs": -26.1,
+   "integrated_lufs": null,
+   "sources": [
+    {
+     "source_file": "sfx/analog/typewriter_sounds_gate13.wav",
+     "source_page": "https://freesound.org/s/697389/",
+     "author": "Gate13",
+     "license": "CC0-1.0",
+     "attribution": null,
+     "cut_start_s": 342.206
+    }
+   ]
+  },
+  {
+   "file": "type_key_6.wav",
+   "kind": "oneshot",
+   "description": "single typewriter key strike",
+   "duration_s": 0.205,
+   "channels": 1,
+   "sample_rate": 48000,
+   "bit_depth": 24,
+   "peak_dbfs": -3.0,
+   "rms_dbfs": -28.3,
+   "integrated_lufs": null,
+   "sources": [
+    {
+     "source_file": "sfx/analog/typewriter_tams22.wav",
+     "source_page": "https://freesound.org/s/43560/",
+     "author": "tams_kp",
+     "license": "CC0-1.0",
+     "attribution": null,
+     "cut_start_s": 25.588
+    }
+   ]
+  },
+  {
+   "file": "type_key_7.wav",
+   "kind": "oneshot",
+   "description": "single typewriter key strike",
+   "duration_s": 0.205,
+   "channels": 1,
+   "sample_rate": 48000,
+   "bit_depth": 24,
+   "peak_dbfs": -3.0,
+   "rms_dbfs": -20.2,
+   "integrated_lufs": null,
+   "sources": [
+    {
+     "source_file": "sfx/analog/typewriter_sounds_gate13.wav",
+     "source_page": "https://freesound.org/s/697389/",
+     "author": "Gate13",
+     "license": "CC0-1.0",
+     "attribution": null,
+     "cut_start_s": 85.789
+    }
+   ]
+  },
+  {
+   "file": "type_key_8.wav",
+   "kind": "oneshot",
+   "description": "single typewriter key strike",
+   "duration_s": 0.205,
+   "channels": 1,
+   "sample_rate": 48000,
+   "bit_depth": 24,
+   "peak_dbfs": -3.0,
+   "rms_dbfs": -28.8,
+   "integrated_lufs": null,
+   "sources": [
+    {
+     "source_file": "sfx/analog/typewriter_sounds_gate13.wav",
+     "source_page": "https://freesound.org/s/697389/",
+     "author": "Gate13",
+     "license": "CC0-1.0",
+     "attribution": null,
+     "cut_start_s": 255.293
+    }
+   ]
+  },
+  {
+   "file": "type_return.wav",
+   "kind": "oneshot",
+   "description": "typewriter carriage return",
+   "duration_s": 1.104,
+   "channels": 1,
+   "sample_rate": 48000,
+   "bit_depth": 24,
+   "peak_dbfs": -3.0,
+   "rms_dbfs": -24.8,
+   "integrated_lufs": -19.9,
+   "sources": [
+    {
+     "source_file": "sfx/analog/typewriter_carriage_return_ramsamba.wav",
+     "source_page": "https://freesound.org/s/318686/",
+     "author": "ramsamba",
+     "license": "CC0-1.0",
+     "attribution": null,
+     "cut_start_s": 0.049
+    }
+   ]
+  },
+  {
+   "file": "vhs_glitch_1.wav",
+   "kind": "oneshot",
+   "description": "VHS tape glitch burst",
+   "duration_s": 0.605,
+   "channels": 1,
+   "sample_rate": 48000,
+   "bit_depth": 24,
+   "peak_dbfs": -3.0,
+   "rms_dbfs": -18.9,
+   "integrated_lufs": -21.1,
+   "sources": [
+    {
+     "source_file": "sfx/tv/vhs_glitch_sassaby.wav",
+     "source_page": "https://freesound.org/people/theolm/sounds/264935/",
+     "author": "Sassaby",
+     "license": "CC0-1.0",
+     "attribution": null,
+     "cut_start_s": 0.17
+    }
+   ]
+  },
+  {
+   "file": "vhs_glitch_2.wav",
+   "kind": "oneshot",
+   "description": "VHS tracking noise burst",
+   "duration_s": 0.505,
+   "channels": 1,
+   "sample_rate": 48000,
+   "bit_depth": 24,
+   "peak_dbfs": -3.0,
+   "rms_dbfs": -23.5,
+   "integrated_lufs": -25.1,
+   "sources": [
+    {
+     "source_file": "sfx/tv/vhs_tracking_hiss_raymonster.wav",
+     "source_page": "https://freesound.org/people/raymonster/sounds/134779/",
+     "author": "raymonster",
+     "license": "CC0-1.0",
+     "attribution": null,
+     "cut_start_s": 134.946
+    }
+   ]
+  },
+  {
+   "file": "vhs_glitch_3.wav",
+   "kind": "oneshot",
+   "description": "VHS tape noise burst",
+   "duration_s": 0.505,
+   "channels": 1,
+   "sample_rate": 48000,
+   "bit_depth": 24,
+   "peak_dbfs": -3.0,
+   "rms_dbfs": -23.8,
+   "integrated_lufs": -24.7,
+   "sources": [
+    {
+     "source_file": "sfx/tv/vhs_noise_lukacafuka.wav",
+     "source_page": "https://freesound.org/people/LukaCafuka/sounds/751393/",
+     "author": "LukaCafuka",
+     "license": "CC0-1.0",
+     "attribution": null,
+     "cut_start_s": 23.09
+    }
+   ]
+  },
+  {
+   "file": "vinyl_loop.wav",
+   "kind": "loop",
+   "description": "vinyl surface crackle loop",
+   "duration_s": 10.0,
+   "channels": 2,
+   "sample_rate": 48000,
+   "bit_depth": 24,
+   "peak_dbfs": -18.0,
+   "rms_dbfs": -48.6,
+   "integrated_lufs": -43.0,
+   "sources": [
+    {
+     "source_file": "sfx/analog/vinyl_crackle_scottyhigh.wav",
+     "source_page": "https://freesound.org/s/493122/",
+     "author": "scottyhigh20",
+     "license": "CC0-1.0",
+     "attribution": null,
+     "cut_start_s": null
+    }
+   ]
+  },
+  {
+   "file": "whoosh_fast_1.wav",
+   "kind": "oneshot",
+   "description": "fast air whoosh (bamboo stick)",
+   "duration_s": 0.455,
+   "channels": 2,
+   "sample_rate": 48000,
+   "bit_depth": 24,
+   "peak_dbfs": -3.0,
+   "rms_dbfs": -17.8,
+   "integrated_lufs": -16.8,
+   "sources": [
+    {
+     "source_file": "sfx/motion/whoosh_qubodup_a.wav",
+     "source_page": "https://freesound.org/s/60026/",
+     "author": "qubodup",
+     "license": "CC0-1.0",
+     "attribution": null,
+     "cut_start_s": 0.024
+    }
+   ]
+  },
+  {
+   "file": "whoosh_fast_2.wav",
+   "kind": "oneshot",
+   "description": "fast air cut whoosh",
+   "duration_s": 0.387,
+   "channels": 2,
+   "sample_rate": 48000,
+   "bit_depth": 24,
+   "peak_dbfs": -3.0,
+   "rms_dbfs": -19.0,
+   "integrated_lufs": null,
+   "sources": [
+    {
+     "source_file": "sfx/motion/whoosh_qubodup_aircut.wav",
+     "source_page": "https://freesound.org/s/60030/",
+     "author": "qubodup",
+     "license": "CC0-1.0",
+     "attribution": null,
+     "cut_start_s": 0.054
+    }
+   ]
+  },
+  {
+   "file": "whoosh_fast_3.wav",
+   "kind": "oneshot",
+   "description": "fast bamboo swoosh",
+   "duration_s": 0.505,
+   "channels": 2,
+   "sample_rate": 48000,
+   "bit_depth": 24,
+   "peak_dbfs": -3.0,
+   "rms_dbfs": -21.3,
+   "integrated_lufs": -18.4,
+   "sources": [
+    {
+     "source_file": "sfx/motion/fast_bamboo_swoosh_zapsplat.wav",
+     "source_page": "https://freesound.org/s/719636/",
+     "author": "zapsplat.com",
+     "license": "CC0-1.0",
+     "attribution": null,
+     "cut_start_s": 0.047
+    }
+   ]
+  },
+  {
+   "file": "whoosh_slow.wav",
+   "kind": "oneshot",
+   "description": "slow air whoosh swell",
+   "duration_s": 1.505,
+   "channels": 2,
+   "sample_rate": 48000,
+   "bit_depth": 24,
+   "peak_dbfs": -3.0,
+   "rms_dbfs": -17.8,
+   "integrated_lufs": -15.8,
+   "sources": [
+    {
+     "source_file": "sfx/motion/woosh_florianreichelt.wav",
+     "source_page": "https://freesound.org/s/683096/",
+     "author": "florianreichelt",
+     "license": "CC0-1.0",
+     "attribution": null,
+     "cut_start_s": 0.175
+    }
+   ]
+  }
+ ]
+}
